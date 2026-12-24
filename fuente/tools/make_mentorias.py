@@ -10,7 +10,7 @@ CSS_A = CSS_A.replace(ns['HERO'], '__MHERO__').replace(ns['MEME'], 'none')
 
 CAL = 'https://calendly.com/manuelmarinlema/15min'
 B = 'https://manuelmarin.co'
-MHERO = open(W + 'tools/men_hero.b64').read()
+MHERO = open(W + 'tools/desk.b64').read()
 MREIKI = open(W + 'tools/men_reiki.b64').read()
 
 def cta(txt='Agenda tu llamada gratis', cls='cbtn'):
@@ -85,7 +85,7 @@ CONTENT = '''  <main class="amar men">
     <!-- 2 · Dolor -->
     <section class="pain" aria-labelledby="pq">
       <div class="pgrid">
-        <div class="aphoto mphoto" data-reveal role="img" aria-label="Manuel Marín sonriendo, sentado, listo para una sesión"></div>
+        <div class="aphoto mphoto" data-reveal role="img" aria-label="Un hombre agotado frente a su computador, con la cabeza apoyada en la mano"></div>
         <div class="ptext">
           <p class="q" id="pq">Tal vez llegaste aquí porque…</p>
           <ul class="plist">''' + ''.join('<li class="pl">%s</li>' % p for p in PAIN) + '''</ul>
@@ -175,7 +175,7 @@ CSS_M = '''
 .mm .hact{display:flex;justify-content:center}
 @media (max-width:760px){.mm .ophr br.d{display:none}}
 .mm .men .ahero2 .rv{transition-delay:2.2s}
-.mm .mphoto{max-width:420px;width:100%;justify-self:center;background-position:50% 25%}
+.mm .mphoto{max-width:420px;width:100%;justify-self:center;background-position:50% 50%}
 @media (max-width:860px){.mm .mphoto{max-width:260px;width:62%;margin:0 auto}}
 /* mente y energía */
 .mm .me2{padding:12vh var(--gut)}
