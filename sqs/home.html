@@ -379,7 +379,7 @@ html{scroll-snap-type:y proximity}
 .mm .wtog[aria-expanded="true"] .wchev{transform:rotate(180deg)}
 .mm .wmore{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.16,1,.3,1)}
 .mm .wmore>div{overflow:hidden;min-height:0}
-.mm .wmore .wsub{margin-top:22px}
+.mm .wmore .wsubs{margin:22px 0 18px}
 .mm .why.open .wmore{grid-template-rows:1fr}
 @media (prefers-reduced-motion:reduce){.mm .tpend{opacity:1;transform:none;transition:none}.mm .wtog{opacity:1}.mm .wmore{transition:none}}
 
@@ -392,6 +392,12 @@ html{scroll-snap-type:y proximity}
 .mm .tpmeme.in:hover{transform:rotate(0) scale(1.02)}
 @media (max-width:860px){.mm .tpgrid{grid-template-columns:1fr;gap:34px}.mm .tpmeme{max-width:280px;width:76%;margin:0 auto}.mm .tptext .q{text-align:center}}
 @media (prefers-reduced-motion:reduce){.mm .tpmeme{opacity:1;transform:none}}
+
+/* historia: aprovechar el ancho en desktop */
+@media (min-width:1100px){
+  .mm .wgrid{max-width:1240px;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr)}
+  .mm .wsubs{display:grid;grid-template-columns:1fr 1fr;gap:56px}.mm .wsubs .wsub{max-width:none;margin-bottom:0}
+}
 
 /* ojo quemado: un solo fuego que envuelve el ojo (alterna en cada parpadeo) */
 .mm .eye .efire{opacity:0;transition:opacity .3s ease}
@@ -456,7 +462,7 @@ html{scroll-snap-type:y proximity}
           <p class="wphr">Prefiero dedicarme a lo que me apasiona que arrepentirme a los 80 de <em>no haber sido valiente</em>.</p>
           <button class="wtog" type="button" aria-expanded="false" aria-controls="wmore">Lee mi historia<span class="wchev" aria-hidden="true"></span></button>
           <div class="wmore" id="wmore"><div>
-          <p class="wsub">Fui el niño juicioso, el que hace las cosas bien y puede con todo. Trabajé en marketing y diseño, me iba bien y me ascendían, pero cada lunes sentía un vacío horrible. Vivía en piloto automático, cansado e irritable, y aun así me quedé más tiempo del que quería, porque <b>el miedo estaba decidiendo por mí</b>: miedo a decepcionar a los que quería, a no estar listo, a que no funcionara. Hasta que me pregunté: <b>¿es esta la vida que quiero seguir viviendo hasta el día que me muera?</b> Ahí me lancé a crear mi propia marca sin tener todo claro, con las ganas, el disfrute y la pasión de hacer que pasara. Entre errores y aprendizajes encontré el sistema para sostenerla, y entendí que <b>no basta la estrategia: hace falta conectar con quien eres, soltar los miedos y confiar en Dios y en tu potencial</b>. Hoy ayudo a quienes sienten ese vacío a crear una marca conectada con ellos y a <b>entrenar la confianza para sostenerla</b>.</p>
+          <div class="wsubs"><p class="wsub">Fui el niño juicioso, el que hace las cosas bien y puede con todo. Trabajé en marketing y diseño, me iba bien y me ascendían, pero cada lunes sentía un vacío horrible. Vivía en piloto automático, cansado e irritable, y aun así me quedé más tiempo del que quería, porque <b>el miedo estaba decidiendo por mí</b>: miedo a decepcionar a los que quería, a no estar listo, a que no funcionara.</p><p class="wsub">Hasta que me pregunté: <b>¿es esta la vida que quiero seguir viviendo hasta el día que me muera?</b> Ahí me lancé a crear mi propia marca sin tener todo claro, con las ganas, el disfrute y la pasión de hacer que pasara. Entre errores y aprendizajes encontré el sistema para sostenerla, y entendí que <b>no basta la estrategia: hace falta conectar con quien eres, soltar los miedos y confiar en Dios y en tu potencial</b>. Hoy ayudo a quienes sienten ese vacío a crear una marca conectada con ellos y a <b>entrenar la confianza para sostenerla</b>.</p></div>
           <a class="go wgo" href="/conoceme" target="_top">Conoce mi historia completa →</a>
           </div></div>
         </div>
