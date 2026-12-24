@@ -17,7 +17,7 @@ def cta(txt='Agenda tu llamada gratis', cls='cbtn'):
     return '<a class="%s" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">→</span></a>' % (cls, CAL, txt)
 
 PAIN = ["“Tengo una idea hace meses y <b>no sé qué me está frenando</b>.”",
-        "“Quiero lanzar lo mío, pero <b>siento que todavía no estoy listo</b>.”",
+        "“Quiero lanzar mi marca, pero <b>siento que todavía no estoy listo</b>.”",
         "“Sé lo que tengo que hacer, <b>pero no lo hago</b>.”",
         "“Estoy tan cansado del trabajo que <b>no me queda energía</b> para mis sueños.”",
         "“Hago todo lo que se supone, pero <b>siento que algo no fluye</b>.”"]
@@ -67,7 +67,7 @@ FAQ = [("¿Me ayudas con mi marca o solo con la mentalidad?", "Con las dos. Trab
        ("¿Las sesiones son virtuales o presenciales?", "Las dos. Virtuales desde cualquier parte del mundo o presenciales en Medellín."),
        ("¿Cuánto cuesta?", "La sesión individual cuesta 100 USD. El paquete de 4 sesiones cuesta 360 USD (90 USD por sesión) y el de 8 cuesta 640 USD (80 USD por sesión). Cada sesión dura 1 hora."),
        ("¿Cuánto tiempo tengo para usar mi paquete?", "Las 4 sesiones se usan en un máximo de 3 meses y las 8 sesiones en un máximo de 6 meses."),
-       ("¿Esto es terapia?", "No. Es un acompañamiento para crear lo tuyo y pasar a la acción, trabajando tu mentalidad y tu energía. No reemplaza un proceso terapéutico; lo complementa."),
+       ("¿Esto es terapia?", "No. Es un acompañamiento para crear tu marca y pasar a la acción, trabajando tu mentalidad y tu energía. No reemplaza un proceso terapéutico; lo complementa."),
        ("¿Qué me sirve más, sesiones 1:1 o (A)mar Adentro?", "Depende de lo que necesitas. Si quieres un método de 3 meses y avanzar con un grupo, (A)mar Adentro. Si necesitas un proceso a tu medida y a tu ritmo, las sesiones 1:1. En la llamada lo vemos juntos."),
        ("¿Y si no sé si es para mí?", "Agenda la llamada gratis. Si no es lo que necesitas, voy a ser el primero en decírtelo.")]
 
@@ -78,7 +78,7 @@ CONTENT = '''  <main class="amar men">
     <section class="ahero2" aria-labelledby="ah">
       <div class="eye heye" data-eye></div>
       <h1 id="ah" class="ophr">¿Y si en vez de intentarlo<br class="d"> con más fuerza, <em><span class="nw">lo intentas</span><br class="d"> con más confianza</em>?</h1>
-      <p class="hsub rv">Un plan hecho a tu medida para crear lo tuyo y entrenar la confianza para sostenerlo, trabajando tu mente y tu energía.</p>
+      <p class="hsub rv">Un plan hecho a tu medida para crear tu marca y entrenar la confianza para sostenerla, trabajando tu mente y tu energía.</p>
       <div class="rv hact">''' + cta() + '''</div>
     </section>
 
@@ -98,7 +98,7 @@ CONTENT = '''  <main class="amar men">
       <h2 class="h2c" id="met">No todo se resuelve <em>pensando</em>.</h2>
       <p class="lead">Por eso trabajamos tanto tu mentalidad como tu energía.</p>
       <div class="megrid">
-        <article class="mecard rv"><div class="meimg mind" aria-hidden="true"></div><div class="metxt"><p class="mek">Mentalidad</p><h3>Cuestionamos los miedos que te frenan, el “no estoy listo” y el “no lo voy a lograr”, y convertimos la confianza <em>en un plan para crear lo tuyo</em>.</h3></div></article>
+        <article class="mecard rv"><div class="meimg mind" aria-hidden="true"></div><div class="metxt"><p class="mek">Mentalidad</p><h3>Cuestionamos los miedos que te frenan, el “no estoy listo” y el “no lo voy a lograr”, y convertimos la confianza <em>en un plan para crear tu marca</em>.</h3></div></article>
         <article class="mecard rv"><div class="meimg energy" aria-hidden="true"></div><div class="metxt"><p class="mek">Energía y espiritualidad</p><h3>Con Reiki sueltas el estrés y el cansancio que la mente sola no logra soltar, y <em>conectas con tu esencia y con Dios</em>.</h3></div></article>
       </div>
       <p class="menote rv">No hacemos Reiki en todas las sesiones. <b>Diseño un plan para ti</b> según lo que necesitas en cada momento.</p>
