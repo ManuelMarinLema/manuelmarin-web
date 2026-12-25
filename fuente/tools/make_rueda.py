@@ -130,7 +130,7 @@ RUEDA_HTML = '''  <main class="amar tmain">
         <div class="tintro" id="rIntro">
           <div class="eye heye" data-eye></div>
           <p class="tkick">Rueda de la vida · 6 minutos</p>
-          <h1 class="ophr">¿Cómo está girando <em>tu vida</em>?</h1>
+          <h1 class="ophr">¿Cómo está girando <em>tu vida?</em></h1>
           <p class="tlead rv">35 afirmaciones sobre las 7 áreas de tu vida. Responde de 0 a 10 qué tan de acuerdo estás, pensando en <b>el último mes</b>. Si ya la habías hecho antes, al final verás cuánto has cambiado.</p>
           <form class="rgate rv" id="rGate" novalidate>
             <input type="text" id="rName" autocomplete="name" placeholder="Tu nombre" aria-label="Tu nombre">
@@ -176,7 +176,7 @@ RUEDA_HTML = '''  <main class="amar tmain">
             </div>
 
             <div class="tsec">
-              <h2 class="rv2">¿Qué puedes hacer <em>este mes</em>?</h2>
+              <h2 class="rv2">¿Qué puedes hacer <em>este mes?</em></h2>
               <p class="tsub rv2">Un hábito pequeño para cada una de las 3 áreas que más piden tu atención. Elige uno y ponle una alarma recurrente, así no dependes de acordarte.</p>
               <div id="rHab"></div>
             </div>

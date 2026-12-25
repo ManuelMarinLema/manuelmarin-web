@@ -227,7 +227,7 @@ MIEDO_HTML = '''  <main class="amar tmain">
         <div class="tintro" id="tIntro">
           <div class="eye heye" data-eye></div>
           <p class="tkick">Test gratis · 1 minuto</p>
-          <h1 class="ophr">¿Qué miedo te está <em>frenando</em>?</h1>
+          <h1 class="ophr">¿Qué miedo te está <em>frenando?</em></h1>
           <p class="tlead rv">La mayoría no cree que sea el miedo lo que los frena. Pensamos que es falta de tiempo, de disciplina o de estrategia. En estas 7 preguntas descubres <b>qué cara del miedo te está alejando de tus metas y qué hacer para soltarla.</b></p>
           <form class="gate rv" id="tGate" novalidate>
             <input type="email" id="tEmail" autocomplete="email" placeholder="Tu mejor correo" aria-label="Tu correo">
@@ -281,7 +281,7 @@ MIEDO_HTML = '''  <main class="amar tmain">
 
           <!-- siguiente paso: evento (hasta el 3 dic) o sesiones 1:1 -->
           <div class="tnext" id="nEvt" hidden>
-            <h2 class="rv2">¿Cuál es el <em>siguiente paso</em>?</h2>
+            <h2 class="rv2">¿Cuál es el <em>siguiente paso?</em></h2>
             <p class="rv2">El miedo no tiene que dirigir tu vida, porque la valentía se entrena. <b>Soltar el miedo te devuelve la energía, la confianza y la capacidad de tomar acción por lo que tanto quieres.</b></p>
             <p class="tbig rv2">Por eso creé <em>Del miedo a la valentía</em>, un evento en vivo y gratis de 3 días (1, 2 y 3 de diciembre, 7:00 pm hora Colombia).</p>
             <ul class="tlist rv2"><li><b>Qué te llevas:</b> ver tu miedo de frente, soltarlo en vivo y una herramienta para volver a tu energía cuando el miedo aparezca.</li><li><b>Cómo funciona:</b> día 1, mirarte · día 2, sentir y soltar · día 3, transformar.</li></ul>
@@ -289,7 +289,7 @@ MIEDO_HTML = '''  <main class="amar tmain">
             <div class="tacts rv2"><a class="cbtn" id="nWa" href="''' + WA + '''" target="_blank" rel="noopener">Entrar al grupo de WhatsApp <span aria-hidden="true">→</span></a></div>
           </div>
           <div class="tnext" id="nSes" hidden>
-            <h2 class="rv2">¿Cuál es el <em>siguiente paso</em>?</h2>
+            <h2 class="rv2">¿Cuál es el <em>siguiente paso?</em></h2>
             <p class="rv2">El miedo no tiene que dirigir tu vida, porque la valentía se entrena. <b>Soltar el miedo te devuelve la energía, la confianza y la capacidad de tomar acción por lo que tanto quieres.</b></p>
             <p class="tbig rv2">En las Sesiones 1:1 trabajamos tu mente y tu energía para que <em id="nWho">tu miedo</em> deje de decidir por ti, y cumplas grandes metas sin quemarte las pestañas.</p>
             <div class="tacts rv2"><a class="cbtn" id="nCal" href="''' + CAL_SES + '''" target="_blank" rel="noopener">Agenda tu llamada gratis <span aria-hidden="true">→</span></a><a class="tlink" id="nMore" href="''' + B + '''/sesiones" target="_top">Conoce las Sesiones 1:1 →</a></div>

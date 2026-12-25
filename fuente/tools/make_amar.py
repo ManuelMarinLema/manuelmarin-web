@@ -94,7 +94,7 @@ CONTENT = '''  <main class="amar">
     <!-- 1 · Hero: el dolor -->
     <section class="ahero2" aria-labelledby="ah">
       <div class="eye heye" data-eye></div>
-      <h1 id="ah" class="ophr">El esfuerzo tiene muy buen marketing, pero <em>resultados mediocres</em>.</h1>
+      <h1 id="ah" class="ophr">El esfuerzo tiene muy buen marketing, pero <em>resultados mediocres.</em></h1>
       <p class="scue" aria-hidden="true">Sigue bajando ↓</p>
     </section>
 
@@ -121,7 +121,7 @@ CONTENT = '''  <main class="amar">
     <!-- 4 · La promesa -->
     <section class="vtext" data-vtext>
       <div class="stick">
-        <h2>En 90 días entrenas la confianza en ti y en Dios para alcanzar <em>grandes metas sin quemarte las pestañas</em>.</h2>
+        <h2>En 90 días entrenas la confianza en ti y en Dios para alcanzar <em>grandes metas sin quemarte las pestañas.</em></h2>
         <div class="go after"></div>
       </div>
     </section>
@@ -163,7 +163,7 @@ CONTENT = '''  <main class="amar">
 
     <!-- 7 · Testimonios -->
     <section class="testi" aria-labelledby="tt" aria-roledescription="carrusel">
-      <h2 id="tt">Lo que pasa cuando <em>dejas de quemarte</em>.</h2>
+      <h2 id="tt">Lo que pasa cuando <em>dejas de quemarte.</em></h2>
       <div class="tview" data-tcar tabindex="0" aria-label="Testimonios. Usa las flechas para avanzar.">
         <div class="ttrack">
 ''' + ''.join(figs) + '''        </div>
@@ -209,7 +209,7 @@ CONTENT = '''  <main class="amar">
     <section class="close" data-close aria-labelledby="ct">
       <div class="cstick">
         <div class="cglow" aria-hidden="true"></div>
-        <h2 class="cphr" id="ct">¿Cuánto más estás dispuesto a esperar para <em>hacer que pase</em>?</h2>
+        <h2 class="cphr" id="ct">¿Cuánto más estás dispuesto a esperar para <em>hacer que pase?</em></h2>
         <div class="cact">
           <p><strong>Agenda una llamada de 20 minutos conmigo.</strong> Si no es para ti, voy a ser el primero en decírtelo.</p>
           ''' + cta('Agenda tu llamada gratis') + '''

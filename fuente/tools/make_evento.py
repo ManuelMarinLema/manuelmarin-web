@@ -291,7 +291,7 @@ html,body{margin:0;background:#000}
     <section class="ehero" data-open aria-label="Mensaje central">
       <canvas class="bubbles" aria-hidden="true"></canvas>
       <div class="eye heye seq" data-eye></div>
-      <h1 class="ophr">No hay que quemarse las pestañas para alcanzar <em>los sueños</em>.</h1>
+      <h1 class="ophr">No hay que quemarse las pestañas para alcanzar <em>los sueños.</em></h1>
       <p class="scrollcue seq" aria-hidden="true">Sigue bajando ↓</p>
     </section>
 
@@ -304,7 +304,7 @@ html,body{margin:0;background:#000}
       <div class="egrid">
         <div class="etext">
           <p class="ekick rv"><b>Evento gratuito en vivo</b> · 1, 2 y 3 de diciembre · 7:00 pm (hora Colombia)</p>
-          <h2 id="eh" class="etitle rv">Del miedo<br>a la <em>valentía</em>.</h2>
+          <h2 id="eh" class="etitle rv">Del miedo<br>a la <em>valentía.</em></h2>
           <p class="esub rv">Tres clases en vivo para que dejes de quemarte las pestañas por tus metas y empieces a avanzar desde la confianza.</p>
           <div class="rv"><a class="btn" href="''' + TALLY + '''" target="_blank" rel="noopener">Quiero mi cupo gratis <span aria-hidden="true">→</span></a>
           <p class="efine">Es gratis. Te enviamos el link de la transmisión al registrarte.</p></div>
@@ -367,11 +367,11 @@ html,body{margin:0;background:#000}
     </section>
 
     <section class="gend" data-gend aria-label="Lo que hago hoy">
-      <div class="gst"><p>Hoy entreno a líderes y marcas personales para que logren metas más grandes sin burnout, <em>desde la confianza en sí mismos y en Dios</em>.</p></div>
+      <div class="gst"><p>Hoy entreno a líderes y marcas personales para que logren metas más grandes sin burnout, <em>desde la confianza en sí mismos y en Dios.</em></p></div>
     </section>
 
     <section class="testi" aria-labelledby="tt" aria-roledescription="carrusel">
-      <h2 id="tt">Lo que pasa cuando <em>dejas de quemarte</em>.</h2>
+      <h2 id="tt">Lo que pasa cuando <em>dejas de quemarte.</em></h2>
       <div class="tview" data-tcar tabindex="0" aria-label="Testimonios. Usa las flechas para avanzar.">
         <div class="ttrack">
 ''' + ''.join(pick) + '''        </div>

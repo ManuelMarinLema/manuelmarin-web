@@ -8,14 +8,14 @@ story = home[home.index('    <section class="story" data-story'):home.index('   
 story = story.replace('<section class="story" data-story', '<section class="story open" data-story', 1)
 story = re.sub(r'\s*<div class="stmore">.*?</div>\n', '\n', story, flags=re.S)
 
-BEL = [("no hay que quemarse las pestañas <em>para alcanzar los sueños</em>.", "El esfuerzo tiene límite. La confianza en ti y en Dios, no."),
-       ("a esta vida vinimos a ser felices y que <em>los sueños se hicieron para cumplirse</em>.", "Felicidad y logro, plenitud y éxito. No tienes que escoger."),
-       ("solo hay dos personas que no puedes decepcionar: <em>tu yo de 8 y tu yo de 80</em>.", "Es la pregunta que me hago antes de cada decisión importante.")]
+BEL = [("no hay que quemarse las pestañas <em>para alcanzar los sueños.</em>", "El esfuerzo tiene límite. La confianza en ti y en Dios, no."),
+       ("a esta vida vinimos a ser felices y que <em>los sueños se hicieron para cumplirse.</em>", "Felicidad y logro, plenitud y éxito. No tienes que escoger."),
+       ("solo hay dos personas que no puedes decepcionar: <em>tu yo de 8 y tu yo de 80.</em>", "Es la pregunta que me hago antes de cada decisión importante.")]
 
 HELLO = '''    <section class="chero" aria-labelledby="ch">
       <div class="agrid">
         <div class="atext">
-          <h2 id="ch" class="atitle rv">Hola, soy <em>Manuel Marín</em>.</h2>
+          <h2 id="ch" class="atitle rv">Hola, soy <em>Manuel Marín.</em></h2>
           <p class="asub rv">Mentor de transformación y maestro de Reiki. Acompaño a líderes y marcas personales a lograr metas más grandes sin burnout, desde la confianza en sí mismos y en Dios.</p>
         </div>
         <div class="aphoto" data-reveal role="img" aria-label="Manuel Marín caminando entre plantas, sonriendo"></div>
@@ -36,7 +36,7 @@ CONTENT = '''  <main class="con">
     <section class="close" data-close aria-labelledby="ct">
       <div class="cstick">
         <div class="cglow" aria-hidden="true"></div>
-        <h2 class="cphr" id="ct">Hoy entiendo que mis grietas me prepararon para <em>acompañarte en las tuyas</em>.</h2>
+        <h2 class="cphr" id="ct">Hoy entiendo que mis grietas me prepararon para <em>acompañarte en las tuyas.</em></h2>
         <div class="cact">
           <p><strong>Empecemos por saber qué te frena.</strong> El test es gratis y toma 3 minutos.</p>
           <div class="cbtns"><a class="cbtn" href="''' + B + '''/test-miedo" target="_top">Haz el test <span aria-hidden="true">→</span></a><a class="cbtn ghost" href="''' + B + '''/amar-adentro" target="_top">Conoce (A)mar Adentro</a></div>

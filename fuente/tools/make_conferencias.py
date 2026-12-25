@@ -49,14 +49,14 @@ CONTENT = '''  <main class="amar conf">
     <section class="ahero2" aria-labelledby="ah">
       <div class="eye heye" data-eye></div>
       <p class="tkick2 rv">Conferencias y talleres para empresas</p>
-      <h1 id="ah" class="ophr">Las empresas entrenan la mitad del rendimiento. <em>Yo entreno la otra mitad</em>.</h1>
-      <p class="hsub rv">Energía, presencia y propósito, para que tu equipo cumpla grandes metas sin quemarse.</p>
+      <h1 id="ah" class="ophr">Haz que tu equipo vuelva a trabajar <em>con ganas.</em></h1>
+      <p class="hsub rv">Para que tu equipo suelte el miedo, entrene la confianza y sostenga la presión sin quemarse las pestañas.</p>
       <div class="rv hact">''' + cta() + '''</div>
     </section>
 
     <!-- 2 · Datos -->
     <section class="stats" aria-labelledby="stt">
-      <h2 class="h2c" id="stt">Un equipo comprometido <em>no se logra con más presión</em>.</h2>
+      <h2 class="h2c" id="stt">Un equipo comprometido <em>no se logra con más presión.</em></h2>
       <p class="lead">Así rinden los equipos con más compromiso frente a los de menos:</p>
       <div class="stgrid">
         <div class="st rv"><p class="stn"><span data-count="23">0</span>%</p><p class="stl">más rentabilidad</p></div>
@@ -120,7 +120,7 @@ CONTENT = '''  <main class="amar conf">
     <section class="close" data-close aria-labelledby="ct">
       <div class="cstick">
         <div class="cglow" aria-hidden="true"></div>
-        <h2 class="cphr" id="ct">Tu equipo ya tiene el talento. <em>Entrenemos la energía para usarlo</em>.</h2>
+        <h2 class="cphr" id="ct">Tu equipo ya tiene el talento. <em>Entrenemos la energía para usarlo.</em></h2>
         <div class="cact">
           <p><strong>Cuéntame qué está viviendo tu equipo.</strong> Te respondo personalmente por WhatsApp.</p>
           ''' + cta() + '''
