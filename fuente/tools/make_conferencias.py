@@ -50,7 +50,7 @@ CONTENT = '''  <main class="amar conf">
       <div class="eye heye" data-eye></div>
       <p class="tkick2 rv">Conferencias y talleres para empresas</p>
       <h1 id="ah" class="ophr">Haz que tu equipo vuelva a trabajar <em>con ganas.</em></h1>
-      <p class="hsub rv">Para que tu equipo suelte el miedo, entrene la confianza y sostenga la presión sin quemarse las pestañas.</p>
+      <p class="hsub rv">Energía, presencia y propósito, para que tu equipo cumpla grandes metas sin quemarse las pestañas.</p>
       <div class="rv hact">''' + cta() + '''</div>
     </section>
 
