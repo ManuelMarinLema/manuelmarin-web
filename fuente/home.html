@@ -391,6 +391,7 @@ html{scroll-snap-type:y proximity}
 /* historia: aprovechar el ancho en desktop */
 @media (min-width:1100px){
   .mm .wgrid{max-width:1240px;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr)}
+  .mm .wphr{font-size:clamp(2rem,3.1vw,2.9rem);line-height:1.22;text-wrap:balance}
   .mm .wsubs{display:grid;grid-template-columns:1fr 1fr;gap:56px}.mm .wsubs .wsub{max-width:none;margin-bottom:0}
 }
 
@@ -403,6 +404,11 @@ html{scroll-snap-type:y proximity}
 .mm .svone.in{clip-path:inset(0 0 0 0 round 12px);opacity:1;transform:none}
 @media (max-width:960px){.mm .svwrap{grid-template-columns:1fr}.mm .svaside{display:none}}
 @media (max-width:760px){.mm .svgrid .svcont{grid-column:1}}
+
+.mm .tpsub{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--soft);margin:22px auto 0;max-width:620px;text-wrap:balance;opacity:0;transform:translateY(14px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1)}
+.mm .tpsub em{color:var(--yellow);font-family:var(--serif)}
+.mm .tpsub.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.mm .tpsub{opacity:1;transform:none;transition:none}}
 
 /* ojo quemado: un solo fuego que envuelve el ojo (alterna en cada parpadeo) */
 .mm .eye .efire{opacity:0;transition:opacity .3s ease}
@@ -450,15 +456,16 @@ html{scroll-snap-type:y proximity}
         <div class="tptext">
       <p class="q" id="tpq">Tal vez te pasa…</p>
       <ul class="tplist">
-        <li class="tpl">“Los lunes se me volvieron una tortura y <b>cada vez estoy más cansado</b>.”</li>
-        <li class="tpl">“Vivo en piloto automático y <b>siento que estoy desperdiciando mi vida</b>.”</li>
-        <li class="tpl">“Por fuera todo funciona, pero <b>por dentro me siento vacío</b>.”</li>
-        <li class="tpl">“Tengo mil ideas, pero <b>le doy mil vueltas y no hago nada</b>.”</li>
-        <li class="tpl">“<b>¿Así va a ser el resto de mi vida?</b>”</li>
+        <li class="tpl">“Cada semana <b>me cuesta más trabajar en algo que no me llena</b> en vez de crear lo mío.”</li>
+        <li class="tpl">“Ya me escuché todos los podcasts y le doy mil vueltas en la cabeza, <b>pero nada que empiezo.</b>”</li>
+        <li class="tpl">“Sé que tengo algo valioso para ofrecer, pero <b>me da miedo que no funcione.</b>”</li>
+        <li class="tpl">“Empiezo con toda la energía y a las pocas semanas <b>se me va la motivación.</b>”</li>
+        <li class="tpl">“¿Así va a ser el resto de mi vida? Todavía <b>no sé qué quiero, pero definitivamente no es esto.</b>”</li>
       </ul>
         </div>
       </div>
-      <p class="tpend">Nadie debería dejar que el miedo<br class="d"> decida <em>la vida que vive.</em></p>
+      <p class="tpend">Nadie debería resignarse a una vida<br class="d"> <em>que lo hace infeliz.</em></p>
+      <p class="tpsub">¿Cuánto más vas a posponer la vida que mereces? <em>Haz que pase.</em></p>
     </section>
 
     <section class="why" data-why aria-labelledby="wt">
@@ -466,7 +473,7 @@ html{scroll-snap-type:y proximity}
         <div class="wphoto" data-wreveal role="img" aria-label="Manuel Marín sonriendo con los ojos cerrados, bajo la luz del sol"></div>
         <div class="wtext">
           <p class="wkick" id="wt">Por qué hago lo que hago</p>
-          <p class="wphr">Prefiero dedicarme a lo que me apasiona que arrepentirme a los 80 de <em>no haber sido valiente.</em></p>
+          <p class="wphr">De sentirme en piloto automático a <em>la valentía para crear mi marca.</em></p>
           <button class="wtog" type="button" aria-expanded="false" aria-controls="wmore">Lee mi historia<span class="wchev" aria-hidden="true"></span></button>
           <div class="wmore" id="wmore"><div>
           <div class="wsubs"><p class="wsub">Fui el niño juicioso, el que puede con todo. Durante 5 años trabajé en marketing y diseño y, aunque me iba bien y me ascendían, cada lunes sentía un vacío horrible. <b>Estaba viviendo en piloto automático</b>, cansado y sintiendo que la vida se me estaba pasando, pero <b>no sabía qué hacer ni cómo salir de ahí: el miedo a no estar listo, a que no funcionara, estaba decidiendo mi vida por mí.</b></p><p class="wsub">Hasta que me pregunté: <b>¿es esta la vida que quiero tener hasta el día que me muera?</b> Ahí me lancé y creé mi propia marca sin tener todo claro, pero con la pasión y la confianza para hacer que pasara. Entre aprendizajes encontré el sistema para sostenerla, y entendí que <b>no basta la estrategia: hace falta conectar con quien eres, soltar los miedos y confiar en Dios y en tu potencial</b>. Hoy ayudo a quienes sienten ese vacío a crear una marca conectada con ellos y a <b>entrenar la confianza para sostenerla</b>.</p></div>
@@ -504,7 +511,7 @@ html{scroll-snap-type:y proximity}
           <span class="svpm" aria-hidden="true"></span>
         </button>
         <div class="svbody" id="sv01"><div><div class="svgrid">
-          <div class="svcont"><p class="svlead">Trabajamos el miedo desde la raíz, con la mente y la energía, para que des <em>el paso que llevas aplazando.</em></p><ul class="svchips"><li>1 hora por sesión</li><li>Virtual o presencial</li></ul><a class="svbtn" href="https://manuelmarin.co/sesiones" target="_top">Conoce las sesiones <span aria-hidden="true">→</span></a></div>
+          <div class="svcont"><p class="svlead">Trabajamos tu mente y tu energía para que lances tu marca y <em>la sostengas sin quemarte.</em></p><ul class="svchips"><li>1 hora por sesión</li><li>Virtual o presencial</li></ul><a class="svbtn" href="https://manuelmarin.co/sesiones" target="_top">Conoce las sesiones <span aria-hidden="true">→</span></a></div>
         </div></div></div>
       </article>
       <article class="svrow">
@@ -526,7 +533,7 @@ html{scroll-snap-type:y proximity}
           <span class="svpm" aria-hidden="true"></span>
         </button>
         <div class="svbody" id="sv03"><div><div class="svgrid">
-          <div class="svcont"><p class="svlead">Sueltas los miedos que te frenan, conectas con tu energía y creas un <em>para qué</em> que te mueve a actuar.</p><ul class="svchips"><li>24 sesiones en vivo</li><li>Abre solo 2 veces al año</li></ul><p class="svmeta" data-open>Próxima cohorte: 19 de enero de 2027</p><p class="svmeta" data-closed>Próxima cohorte: agosto de 2027 · Lista de espera abierta</p><a class="svbtn" href="https://manuelmarin.co/amar-adentro" target="_top">Conoce (A)mar Adentro <span aria-hidden="true">→</span></a></div>
+          <div class="svcont"><p class="svlead">Sueltas los miedos que te frenan, conectas con tu esencia y con Dios, y creas <em>el sistema para lanzar tu marca y sostenerla.</em></p><ul class="svchips"><li>24 sesiones en vivo</li><li>Abre solo 2 veces al año</li></ul><p class="svmeta" data-open>Próxima cohorte: 19 de enero de 2027</p><p class="svmeta" data-closed>Próxima cohorte: agosto de 2027 · Lista de espera abierta</p><a class="svbtn" href="https://manuelmarin.co/amar-adentro" target="_top">Conoce (A)mar Adentro <span aria-hidden="true">→</span></a></div>
         </div></div></div>
       </article>
       </div>
@@ -534,7 +541,7 @@ html{scroll-snap-type:y proximity}
     </section>
 
     <section class="testi" aria-labelledby="tt" aria-roledescription="carrusel">
-      <h2 id="tt">Lo que pasa cuando <em>dejas de quemarte.</em></h2>
+      <h2 id="tt">Lo que pasa cuando <em>trabajamos juntos.</em></h2>
       <div class="tview" data-tcar tabindex="0" aria-label="Testimonios. Usa las flechas para avanzar.">
         <div class="ttrack">
         <figure class="tslide" role="group" aria-roledescription="testimonio" aria-label="1 de 15">
@@ -811,7 +818,7 @@ html{scroll-snap-type:y proximity}
   }
 
   /* ---- Tal vez te pasa: las frases aparecen una a una ---- */
-  var tpl=[].slice.call(root.querySelectorAll('.tpmeme,.tpl,.tpend'));
+  var tpl=[].slice.call(root.querySelectorAll('.tpmeme,.tpl,.tpend,.tpsub'));
   if(tpl.length&&'IntersectionObserver' in window){var tio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=tpl.indexOf(e.target);setTimeout(function(){e.target.classList.add('in')},Math.min(i,4)*140);tio.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});tpl.forEach(function(l){tio.observe(l)})}else tpl.forEach(function(l){l.classList.add('in')});
 
   /* ---- Historia plegable ---- */
