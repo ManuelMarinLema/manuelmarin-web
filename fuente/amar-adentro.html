@@ -423,6 +423,29 @@ html{scroll-snap-type:y proximity}
 .mm .pl.in{opacity:1;transform:none}
 .mm .presol{font-family:var(--serif);font-size:clamp(1.2rem,1.9vw,1.5rem);line-height:1.45;max-width:760px;margin:0 auto 22px;text-wrap:balance}
 .mm .ptest{font-size:14px;color:var(--soft)}
+/* ¿Es para ti?: tarjetas plegables */
+.mm .panels{align-items:start}
+.mm .panel{padding:26px 28px}
+.mm .panel h3{margin:0}
+.mm .phead{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left}
+.mm .pchev{flex:none;position:relative;width:30px;height:30px;border:1px solid var(--accent);border-radius:50%;transition:transform .5s cubic-bezier(.16,1,.3,1),background .3s}
+.mm .pchev::before{content:"";position:absolute;left:50%;top:45%;width:7px;height:7px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:translate(-50%,-50%) rotate(45deg)}
+.mm .pbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.16,1,.3,1)}
+.mm .pbody>div{overflow:hidden;min-height:0}
+.mm .pbody ul{padding-top:24px}
+.mm .pbody li{opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease}
+.mm .panel.open .pbody{grid-template-rows:1fr}
+.mm .panel.open .pchev{transform:rotate(180deg);background:rgba(237,170,86,.12)}
+.mm .panel.open .pbody li{opacity:1;transform:none}
+.mm .panel.open .pbody li:nth-child(2){transition-delay:.06s}.mm .panel.open .pbody li:nth-child(3){transition-delay:.12s}.mm .panel.open .pbody li:nth-child(4){transition-delay:.18s}.mm .panel.open .pbody li:nth-child(5){transition-delay:.24s}
+@media (hover:hover){
+  .mm .panel.in:hover .pbody,.mm .panel:focus-within .pbody{grid-template-rows:1fr}
+  .mm .panel.in:hover .pchev,.mm .panel:focus-within .pchev{transform:rotate(180deg);background:rgba(237,170,86,.12)}
+  .mm .panel.in:hover .pbody li,.mm .panel:focus-within .pbody li{opacity:1;transform:none}
+  .mm .panel.in:hover .pbody li:nth-child(2){transition-delay:.06s}.mm .panel.in:hover .pbody li:nth-child(3){transition-delay:.12s}.mm .panel.in:hover .pbody li:nth-child(4){transition-delay:.18s}.mm .panel.in:hover .pbody li:nth-child(5){transition-delay:.24s}
+}
+@media (prefers-reduced-motion:reduce){.mm .pbody,.mm .pbody li,.mm .pchev{transition:none}}
+
 .mm .pl b{color:var(--fg);font-weight:700}
 .mm .ptest a{color:var(--fg);font-weight:700}
 
@@ -733,9 +756,10 @@ html{scroll-snap-type:y proximity}
     <!-- 8 · ¿Es para ti? -->
     <section class="fit" aria-labelledby="fitt">
       <h2 class="h2c" id="fitt">¿Es para ti este viaje?</h2>
-      <div class="panels"><article class="panel"><h3>Es para ti si…</h3><ul><li>Sientes que vives en piloto automático en un trabajo que no te llena.</li><li>Tienes una idea de marca o proyecto y llevas meses dándole vueltas.</li><li>Te da miedo lanzarte, que no funcione o no estar listo.</li><li>Has empezado varias veces y a las pocas semanas se te va la motivación.</li><li>Quieres crear algo conectado contigo, no seguir una fórmula ajena.</li></ul></article><article class="panel"><h3>Te ayudará a…</h3><ul><li>Tener claro qué quieres crear, para quién y por qué te elegirían.</li><li>Soltar los miedos que te frenan y dar el primer paso.</li><li>Construir tu historia, tu oferta y tu forma de comunicarla.</li><li>Sostener tu marca en los días difíciles, sin quemarte.</li><li>No hacerlo solo: un grupo que te sostiene en los días en que tú no puedes.</li></ul></article><article class="panel"><h3>No es para ti si…</h3><ul><li>Prefieres pagar el costo de tus errores antes que invertir en tu crecimiento y confianza.</li><li>Prefieres culpar a la suerte o al destino en vez de tomar acción y hacer que las cosas pasen.</li><li>Buscas una solución mágica que no requiera valentía, apertura ni vulnerabilidad.</li><li>Solo quieres acumular más información, pero no vas a hacer nada con ella.</li><li>No estás dispuesto a mirarte de frente ni a invertir en tu transformación.</li></ul></article></div>
+      <div class="panels"><article class="panel"><h3><button class="phead" type="button" aria-expanded="false">Es para ti si…<span class="pchev" aria-hidden="true"></span></button></h3><div class="pbody"><div><ul><li>Sientes que vives en piloto automático en un trabajo que no te llena.</li><li>Tienes una idea de marca o proyecto y llevas meses dándole vueltas.</li><li>Te da miedo lanzarte, que no funcione o no estar listo.</li><li>Has empezado varias veces y a las pocas semanas se te va la motivación.</li><li>Quieres crear algo conectado contigo, no seguir una fórmula ajena.</li></ul></div></div></article><article class="panel"><h3><button class="phead" type="button" aria-expanded="false">Te ayudará a…<span class="pchev" aria-hidden="true"></span></button></h3><div class="pbody"><div><ul><li>Tener claro qué quieres crear, para quién y por qué te elegirían.</li><li>Soltar los miedos que te frenan y dar el primer paso.</li><li>Construir tu historia, tu oferta y tu forma de comunicarla.</li><li>Sostener tu marca en los días difíciles, sin quemarte.</li><li>No hacerlo solo: un grupo que te sostiene en los días en que tú no puedes.</li></ul></div></div></article><article class="panel"><h3><button class="phead" type="button" aria-expanded="false">No es para ti si…<span class="pchev" aria-hidden="true"></span></button></h3><div class="pbody"><div><ul><li>Prefieres pagar el costo de tus errores antes que invertir en tu crecimiento y confianza.</li><li>Prefieres culpar a la suerte o al destino en vez de tomar acción y hacer que las cosas pasen.</li><li>Buscas una solución mágica que no requiera valentía, apertura ni vulnerabilidad.</li><li>Solo quieres acumular más información, pero no vas a hacer nada con ella.</li><li>No estás dispuesto a mirarte de frente ni a invertir en tu transformación.</li></ul></div></div></article></div>
     </section>
 
+    <script>(function(){var r=document.querySelector('.mm');if(!r)return;[].forEach.call(r.querySelectorAll('.panel .phead'),function(b){b.addEventListener('click',function(){var p=b.closest('.panel'),o=!p.classList.contains('open');p.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});var ps=r.querySelector('.panels');function fitH(){if(!ps)return;ps.style.minHeight='';if(!matchMedia('(hover:hover) and (min-width:861px)').matches)return;var mx=0;[].forEach.call(ps.querySelectorAll('.panel'),function(p){var h=p.querySelector('.phead').offsetHeight+p.querySelector('.pbody>div').scrollHeight+52;if(h>mx)mx=h});ps.style.minHeight=mx+'px'}fitH();addEventListener('resize',fitH);if(document.fonts)document.fonts.ready.then(fitH)})();</script>
     <!-- 6 · Qué incluye -->
     <section class="incl" aria-labelledby="it">
       <h2 class="h2c" id="it">Lo que vives <em>adentro</em></h2>
