@@ -251,7 +251,7 @@ CSS = '''
 .mm .ptext .plist{margin:0 0 30px;max-width:none}
 .mm .ptext .pl{text-wrap:pretty;position:relative;padding-left:40px;text-align:left;color:var(--soft)}
 .mm .ptext .pl::before{content:"";position:absolute;left:0;top:.18em;width:22px;height:22px;background:__SUN__ center/contain no-repeat}
-.mm .ptext .pl b{color:var(--yellow);font-weight:600}
+.mm .ptext .pl b{color:var(--fg);font-weight:700}
 .mm .ptext .ptest{text-align:left}
 @media (max-width:860px){.mm .pgrid{grid-template-columns:1fr;gap:34px}.mm .pmeme{max-width:300px;width:78%;margin:0 auto}}
 /* la verdad */
@@ -288,6 +288,7 @@ CSS = '''
 .mm .pl.in{opacity:1;transform:none}
 .mm .presol{font-family:var(--serif);font-size:clamp(1.2rem,1.9vw,1.5rem);line-height:1.45;max-width:760px;margin:0 auto 22px;text-wrap:balance}
 .mm .ptest{font-size:14px;color:var(--soft)}
+.mm .ptest a{color:var(--fg);font-weight:700}
 /* lo que te llevas */
 .mm .gains{padding:12vh var(--gut) 12vh}
 .mm .gains .h2c{margin-bottom:9vh}

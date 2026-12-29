@@ -16,11 +16,11 @@ MREIKI = open(W + 'tools/men_reiki.b64').read()
 def cta(txt='Agenda tu llamada gratis', cls='cbtn'):
     return '<a class="%s" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">→</span></a>' % (cls, CAL, txt)
 
-PAIN = ["“Tengo una idea hace meses y <b>no sé qué me está frenando</b>.”",
-        "“Quiero lanzar mi marca, pero <b>siento que todavía no estoy listo</b>.”",
-        "“Sé lo que tengo que hacer, <b>pero no lo hago</b>.”",
+PAIN = ["“Tengo una idea hace meses y <b>no sé qué me está frenando.</b>”",
+        "“Quiero lanzar mi marca, pero <b>siento que todavía no estoy listo.</b>”",
+        "“Sé lo que tengo que hacer, <b>pero no lo hago.</b>”",
         "“Estoy tan cansado del trabajo que <b>no me queda energía</b> para mis sueños.”",
-        "“Hago todo lo que se supone, pero <b>siento que algo no fluye</b>.”"]
+        "“Hago todo lo que se supone, pero <b>siento que algo no fluye.</b>”"]
 
 STEPS = [("Llamada gratis de 20 minutos", "Me cuentas qué quieres lograr y vemos juntos si esto es para ti."),
          ("Diseñamos tu plan", "Definimos qué quieres crear, qué trabajamos primero (fundamentos, historia, oferta, comunicación o ventas) y en qué momento entra el Reiki."),

@@ -17,10 +17,10 @@ if not CONF.startswith('data:'):
 def cta(txt='Conversemos', cls='cbtn'):
     return '<a class="%s" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">→</span></a>' % (cls, WA, txt)
 
-PAIN = ["“La gente cumple, pero <b>ya no tiene chispa</b>.”",
-        "“Cada tanto <b>se nos va alguien bueno</b>.”",
-        "“Vivimos apagando incendios y <b>el estrés se volvió normal</b>.”",
-        "“Hay talento, pero <b>nadie se atreve a decir lo que piensa</b>.”"]
+PAIN = ["“La gente cumple, pero <b>ya no tiene chispa.</b>”",
+        "“Cada tanto <b>se nos va alguien bueno.</b>”",
+        "“Vivimos apagando incendios y <b>el estrés se volvió normal.</b>”",
+        "“Hay talento, pero <b>nadie se atreve a decir lo que piensa.</b>”"]
 
 STEPS = [("Cuestionamos", "Empiezo con preguntas incómodas. El equipo pone sobre la mesa lo que lo está quemando: la creencia de que aquí se rinde a punta de esfuerzo, el miedo a fallar y el “sí” que se dice por no saber decir “no”."),
          ("Respiramos", "Hacemos una respiración guiada en vivo y explico la neurociencia de por qué funciona. En minutos la sala pasa de modo alerta a modo calma, y la gente lo siente en el cuerpo, no en una diapositiva."),
