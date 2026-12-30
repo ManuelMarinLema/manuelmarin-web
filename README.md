@@ -21,6 +21,8 @@ Cada página de Squarespace tiene un Code Block con 3 líneas, y esas líneas no
 | `/sesiones` | `sesiones` | `sqs/sesiones.html` |
 | `/conferencias` | `conferencias` | `sqs/conferencias.html` |
 | `/conoceme` | `conoceme` | `sqs/conoceme.html` |
+| `/haz-que-pase` | `haz-que-pase` | `sqs/haz-que-pase.html` |
+| `/tabla-de-decision` | `tabla-de-decision` | `sqs/tabla-de-decision.html` |
 | `/test-miedo` | `test-miedo` | `sqs/test-miedo.html` |
 | `/test-rueda-de-la-vida` | `test-rueda-de-la-vida` | `sqs/test-rueda-de-la-vida.html` |
 
