@@ -419,6 +419,22 @@ html{scroll-snap-type:y proximity}
 @media (prefers-reduced-motion:reduce){.mm .eye .efire .grow{transition:none}}
 .mm:not(.wl) [data-closed]{display:none!important}
 .mm.wl [data-open]{display:none!important}
+
+/* Haz que pase: lo primero en ¿Cómo trabajar conmigo? */
+.mm .first{max-width:1120px;margin:0 auto 64px;padding:44px 48px;border:1px solid rgba(237,170,86,.45);border-radius:22px;background:radial-gradient(90% 120% at 100% 0%,rgba(237,170,86,.12),transparent 60%);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:center}
+.mm .first .fkick{font-size:14px;color:var(--yellow);margin:0 0 14px}
+.mm .first h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.5vw,2.1rem);line-height:1.25;margin:0 0 14px;text-wrap:balance}
+.mm .first h3 em{color:var(--yellow)}
+.mm .first .fdesc{font-size:16px;line-height:1.65;color:var(--soft);margin:0;max-width:560px}
+.mm .first .fdesc b{color:var(--fg);font-weight:700}
+.mm .first .fbuy{text-align:center}
+.mm .first .fnum{font-family:var(--serif);font-size:clamp(2.6rem,4vw,3.4rem);line-height:1;margin:0 0 22px}
+.mm .first .fnum span{font-family:var(--sans);font-size:15px;color:var(--soft);margin-left:-4px}
+@media (max-width:760px){.mm .first{grid-template-columns:1fr;padding:32px 24px;margin-bottom:44px}.mm .first .fbuy{text-align:left}}
+
+/* menú de seis opciones en pantallas medianas */
+.mm .nav .menu a{white-space:nowrap}
+@media (min-width:861px) and (max-width:990px){.mm .nav .menu{gap:14px;font-size:13px}.mm .nav .menu .mtest{padding:7px 13px}}
 </style>
 </head>
 <body>
@@ -426,7 +442,7 @@ html{scroll-snap-type:y proximity}
 <script>(function(){var d=new Date(Date.now()-5*36e5).toISOString().slice(0,10);if(d>='2026-12-16'||/[?&]wl=1/.test(location.search))document.currentScript.parentNode.classList.add('wl');})();</script>
   <header class="nav">
     <a class="logo" href="https://manuelmarin.co" target="_top"><div class="eye" data-eye></div><span>Manuel Marín</span></a>
-    <nav class="menu" id="mmMenu"><a href="https://manuelmarin.co/sesiones" target="_top">Sesiones 1:1</a><a href="https://manuelmarin.co/conferencias" target="_top">Conferencias</a><a href="https://manuelmarin.co/amar-adentro" target="_top">(A)mar Adentro</a><a href="https://manuelmarin.co/conoceme" target="_top">Conóceme</a><a class="mtest" href="https://manuelmarin.co/test-miedo" target="_top">Haz el test</a></nav>
+    <nav class="menu" id="mmMenu"><a href="https://manuelmarin.co/haz-que-pase" target="_top">Haz que pase</a><a href="https://manuelmarin.co/sesiones" target="_top">Sesiones 1:1</a><a href="https://manuelmarin.co/conferencias" target="_top">Conferencias</a><a href="https://manuelmarin.co/amar-adentro" target="_top">(A)mar Adentro</a><a href="https://manuelmarin.co/conoceme" target="_top">Conóceme</a><a class="mtest" href="https://manuelmarin.co/tabla-de-decision" target="_top">Encuentra tu idea</a></nav>
     <button class="burger" type="button" aria-controls="mmMenu" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
   </header>
   <div class="depth" aria-hidden="true"><b data-depth>0 m</b><div class="gauge"><div class="dot"></div></div><span>prof.</span></div>
@@ -501,6 +517,14 @@ html{scroll-snap-type:y proximity}
 
     <section class="svc" id="trabaja" aria-labelledby="svt">
       <h2 id="svt">¿Cómo trabajar conmigo?</h2>
+      <article class="first" aria-labelledby="fst">
+        <div>
+          <p class="fkick">El primer paso para crear tu marca</p>
+          <h3 id="fst">Haz que pase: toma acción <em>aunque no tengas ganas.</em></h3>
+          <p class="fdesc">Un curso virtual de 5 clases con un reto diario para <b>elegir una de tus mil ideas y dar el primer paso.</b></p>
+        </div>
+        <div class="fbuy"><p class="fnum">12 <span>USD</span></p><a class="cbtn" href="https://manuelmarin.co/haz-que-pase" target="_top">Conoce Haz que pase <span aria-hidden="true">→</span></a></div>
+      </article>
       <div class="svwrap">
       <div class="svlist">
       <article class="svrow">
@@ -630,8 +654,8 @@ html{scroll-snap-type:y proximity}
         <div class="cglow" aria-hidden="true"></div>
         <h2 class="cphr" id="ct">Que a los 80 no te arrepientas de no haber sido <em>valiente.</em></h2>
         <div class="cact">
-          <p><strong>El primer paso es gratis.</strong> Descubre qué miedo te está frenando y cómo empezar a soltarlo.</p>
-          <a class="cbtn" href="https://manuelmarin.co/test-miedo" target="_top">Haz el test <span aria-hidden="true">→</span></a>
+          <p><strong>Empieza gratis.</strong> Pon tus mil ideas en la tabla de decisión y descubre cuál te conviene crear primero.</p>
+          <a class="cbtn" href="https://manuelmarin.co/tabla-de-decision" target="_top">Encuentra tu mejor idea <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>

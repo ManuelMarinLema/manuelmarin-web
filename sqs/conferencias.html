@@ -622,12 +622,16 @@ html{scroll-snap-type:y proximity}
 @media (prefers-reduced-motion:reduce){.mm .eye .efire .grow{transition:none}}
 .mm:not(.wl) [data-closed]{display:none!important}
 .mm.wl [data-open]{display:none!important}
+
+/* menú de seis opciones en pantallas medianas */
+.mm .nav .menu a{white-space:nowrap}
+@media (min-width:861px) and (max-width:990px){.mm .nav .menu{gap:14px;font-size:13px}.mm .nav .menu .mtest{padding:7px 13px}}
 </style>
 <div class="mm">
 <script>(function(){var d=new Date(Date.now()-5*36e5).toISOString().slice(0,10);if(d>='2026-12-16'||/[?&]wl=1/.test(location.search))document.currentScript.parentNode.classList.add('wl');})();</script>
   <header class="nav">
     <a class="logo" href="/" target="_top"><div class="eye" data-eye></div><span>Manuel Marín</span></a>
-    <nav class="menu" id="mmMenu"><a href="/sesiones" target="_top">Sesiones 1:1</a><a href="/conferencias" target="_top" aria-current="page" class="cur">Conferencias</a><a href="/amar-adentro" target="_top">(A)mar Adentro</a><a href="/conoceme" target="_top">Conóceme</a><a class="mtest" href="/test-miedo" target="_top">Haz el test</a></nav>
+    <nav class="menu" id="mmMenu"><a href="/haz-que-pase" target="_top">Haz que pase</a><a href="/sesiones" target="_top">Sesiones 1:1</a><a href="/conferencias" target="_top" aria-current="page" class="cur">Conferencias</a><a href="/amar-adentro" target="_top">(A)mar Adentro</a><a href="/conoceme" target="_top">Conóceme</a><a class="mtest" href="/tabla-de-decision" target="_top">Encuentra tu idea</a></nav>
     <button class="burger" type="button" aria-controls="mmMenu" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
   </header>
   <div class="depth" aria-hidden="true"><b data-depth>0 m</b><div class="gauge"><div class="dot"></div></div><span>prof.</span></div>
