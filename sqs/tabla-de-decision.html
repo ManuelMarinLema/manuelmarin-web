@@ -808,6 +808,13 @@ html,body{overflow-x:clip}
 /* menú de seis opciones en pantallas medianas */
 .mm .nav .menu a{white-space:nowrap}
 @media (min-width:861px) and (max-width:990px){.mm .nav .menu{gap:14px;font-size:13px}.mm .nav .menu .mtest{padding:7px 13px}}
+.mm .dleer{max-width:640px;margin:52px auto 0;padding:28px 30px;border:1px solid var(--line);border-radius:18px;text-align:left}
+.mm .dleer h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 14px;color:var(--yellow)}
+.mm .dleer ul{list-style:none;margin:0;padding:0}
+.mm .dleer li{margin:0;padding:10px 0;font-size:15px;line-height:1.65;color:var(--soft)}
+.mm .dleer li b{color:var(--fg);font-weight:700}
+.mm .dr p b{color:var(--fg);font-weight:700}
+.mm .dr p+p{margin-top:10px}
 /* sin palabras viudas */
 .mm p,.mm li,.mm blockquote{text-wrap:pretty}
 </style>
@@ -863,6 +870,7 @@ html,body{overflow-x:clip}
             <div class="eye heye" data-eye></div>
             <p class="tkick" id="dKick"></p>
             <div id="dTop"></div>
+            <div class="dleer"><h3>Cómo se lee tu tabla</h3><ul><li><b>Muerto por dentro</b> es el primer filtro. En 0, la idea te da vida. De 1 a 3, hay una parte que te apaga y toca replantearla. De 4 en adelante se descarta.</li><li><b>Miedo</b> es el segundo. Hasta 7 puedes tomar acción con miedo y todo. De 8 en adelante te paraliza y toca hacerla más pequeña.</li><li><b>Pasión</b> decide. Entre las que pasan los dos filtros, gana la que más te apasiona. Si empatan, gana la que más miedo te da.</li></ul></div>
             <div class="dtable" id="dTable"></div>
             <div class="tsec" id="dHistS" hidden>
               <h2>Tu <em>camino</em></h2>
@@ -1210,11 +1218,11 @@ html,body{overflow-x:clip}
       nombre=n; correo=v; result(); });
 
     /* 4 · reglas de Manu
-       muerto por dentro > 2: se descarta · 1 o 2: se replantea · miedo 8 o más: se replantea
+       muerto por dentro > 3: se descarta · 1 a 3: se replantea · miedo 8 o más: se replantea
        gana la que más apasiona; en empate, la que más miedo da (hasta 7) */
     function decide(list){
       var out=list.map(function(d){ var r={t:d.t,pasion:d.pasion,miedo:d.miedo,muerto:d.muerto,por:''};
-        if(d.muerto>2) r.estado='descartar'; else if(d.muerto>0){ r.estado='replantear'; r.por='alma'; }
+        if(d.muerto>3) r.estado='descartar'; else if(d.muerto>0){ r.estado='replantear'; r.por='alma'; }
         else if(d.miedo>=8){ r.estado='replantear'; r.por='miedo'; } else r.estado='espera'; return r; });
       var c=out.filter(function(r){ return r.estado==='espera'; }), byFear=false, win=[];
       if(c.length){ var mp=Math.max.apply(0,c.map(function(r){ return r.pasion; })); win=c.filter(function(r){ return r.pasion===mp; });
@@ -1223,11 +1231,34 @@ html,body{overflow-x:clip}
       return {ideas:out,win:win,byFear:byFear}; }
     window.__mmT.decide=decide;
 
+    /* une las tres últimas palabras para no dejar viudas */
+    function nb(t){ return t.replace(/ (\S+) (\S+)$/,'\u00a0$1\u00a0$2'); }
+
+    /* explica cada idea: por qué quedó ahí y qué hacer con ella */
+    function why(r,w){ var o=[];
+      if(r.estado==='descartar'){
+        o.push(['Por qué:','le pusiste '+r.muerto+' en muerto por dentro. De 4 en adelante, la idea te quita más vida de la que te da'+(r.pasion>=7?', aunque te apasione.':'.')+' Si la empiezas así, lo más probable es que la sueltes al primer día difícil.']);
+        o.push(['Qué hacer:','suéltala sin culpa. Antes, anota qué era lo que sí te gustaba de ella y llévalo a otra idea.']);
+      } else if(r.por==='alma'){
+        o.push(['Por qué:','le pusiste '+r.muerto+' en muerto por dentro. Hay una parte de esta idea que te apaga y, si la dejas así, con el tiempo va a pesar más.']);
+        o.push(['Qué cambiar:','imagínate haciéndola un martes cualquiera. ¿Qué te daría pereza: el tema, las personas, el formato o la forma de venderla? Cambia solo esa parte y vuelve a calificarla. Cuando llegue a 0, pasa este filtro.']);
+        if(r.miedo>=8) o.push(['Y el miedo:','está en '+r.miedo+'. También necesitas una versión más pequeña, que baje el miedo a 7 o menos.']);
+      } else if(r.por==='miedo'){
+        o.push(['Por qué:','esta idea te da vida, pero le pusiste '+r.miedo+' de miedo. De 8 en adelante el miedo paraliza, y la idea se queda dando vueltas en tu cabeza.']);
+        o.push(['Qué cambiar:','hazla más pequeña hasta que el miedo baje a 7 o menos. Pruébala con una sola persona, un solo día o una primera versión sencilla que puedas hacer esta semana.']);
+      } else if(r.estado==='elegida'){
+        o.push(['Por qué:','te da vida, el miedo está en '+r.miedo+' y puedes tomar acción con él, y le pusiste '+r.pasion+' en pasión.']);
+      } else {
+        o.push(['Por qué:','pasa los dos filtros: te da vida y el miedo no te paraliza.'+(w?(w.pasion>r.pasion?' Queda en espera porque “'+esc(w.t)+'” te apasiona más ('+w.pasion+' contra '+r.pasion+').':w.miedo>r.miedo?' Empató en pasión con “'+esc(w.t)+'”, que te da más miedo.':' Empató con “'+esc(w.t)+'” y tú decidiste.'):'')]);
+        if(w) o.push(['Qué hacer:','guárdala. Primero dale toda tu energía a la que elegiste.']);
+      }
+      return o; }
+
     function table(D){ var ord={elegida:0,espera:1,replantear:2,descartar:3};
+      var w=D.win.length===1?D.win[0]:null;
       $('dTable').innerHTML=D.ideas.slice().sort(function(a,b){ return ord[a.estado]-ord[b.estado]||b.pasion-a.pasion||b.miedo-a.miedo; }).map(function(r){
-        var p=r.estado==='descartar'?'Descártala: esta idea te apaga.':r.por==='alma'?'Replantéala: algo de esta idea no es tuyo. ¿Qué tendría que cambiar para que te dé vida?'
-          :r.por==='miedo'?'Replantéala para que sea posible: ¿cuál es la versión más pequeña de esta idea que podrías empezar esta semana?':'';
-        return '<div class="dr '+r.estado+'"><div class="drh"><h3>'+esc(r.t)+'</h3><span class="dst">'+EST[r.estado]+'</span></div><ul class="dn"><li>Pasión <b>'+r.pasion+'</b></li><li>Miedo <b>'+r.miedo+'</b></li><li>Muerto por dentro <b>'+r.muerto+'</b></li></ul>'+(p?'<p>'+p+'</p>':'')+'</div>'; }).join(''); }
+        var p=why(r,w).map(function(x){ return '<p>'+(x[0]?'<b>'+x[0]+'</b> ':'')+nb(x[1])+'</p>'; }).join('');
+        return '<div class="dr '+r.estado+'"><div class="drh"><h3>'+esc(r.t)+'</h3><span class="dst">'+EST[r.estado]+'</span></div><ul class="dn"><li>Pasión <b>'+r.pasion+'</b></li><li>Miedo <b>'+r.miedo+'</b></li><li>Muerto por dentro <b>'+r.muerto+'</b></li></ul>'+p+'</div>'; }).join(''); }
 
     function result(){ var D=decide(ideas), me=++run; $('dSave').textContent=''; $('dHistS').hidden=true; $('dNext').hidden=true;
       var tie=D.win.length>1; $('dPdfBtn').hidden=tie;
@@ -1244,7 +1275,11 @@ html,body{overflow-x:clip}
         if(D.byFear||w.miedo>=4) h+='<p class="dwhy">El miedo no es una señal de que vas por mal camino. Muchas veces es la señal de que <b>eso te importa de verdad.</b></p>';
       } else { var rp=D.ideas.filter(function(r){ return r.estado==='replantear'; }).sort(function(a,b){ return b.pasion-a.pasion||b.miedo-a.miedo; })[0];
         $('dKick').textContent=nombre.split(' ')[0]+', este es tu resultado';
-        h='<h2 class="dwin">Hoy ninguna de tus ideas <em>pasa el filtro.</em></h2><p class="dwhy">Y eso también es información. '+(rp?'Empieza replanteando la que más te apasiona: <b>'+esc(rp.t)+'.</b>':'Todas te apagan. <b>¿Qué idea no te atreviste a escribir?</b>')+'</p>'; }
+        if(rp){ var alma=rp.por==='alma';
+          h='<h2 class="dwin">Tu idea más cercana es <em>'+esc(rp.t)+'.</em></h2>'
+           +'<p class="dwhy">'+nb('Todavía no pasa el filtro, y <b>'+(alma?(rp.miedo>=8?'le faltan dos ajustes.</b>':'le falta un ajuste.</b>'):'le falta un ajuste.</b>')+' '+(alma?'Le pusiste '+rp.muerto+' en muerto por dentro: algo de esta idea te apaga.'+(rp.miedo>=8?' Además, el miedo está en '+rp.miedo+' y a ese nivel paraliza.':''):'Te da vida, pero el miedo está en '+rp.miedo+' y a ese nivel paraliza.'))+'</p>'
+           +'<p class="dwhy">'+nb('Abajo te explico qué pasó con cada idea y qué cambiarle. Cuando la ajustes, toca “Ajustar mis respuestas” y vuelve a calificarla.')+'</p>'; }
+        else h='<h2 class="dwin">Hoy todas tus ideas <em>te apagan.</em></h2><p class="dwhy">'+nb('A todas les pusiste 4 o más en muerto por dentro. Pasa mucho cuando escribimos las ideas que creemos que <b>deberíamos hacer</b>, y dejamos por fuera las que de verdad queremos.')+'</p><p class="dwhy"><b>¿Qué idea no te atreviste a escribir?</b> Agrégala y vuelve a hacer la tabla.</p>'; }
       $('dTop').innerHTML=h; table(D); }
 
     function finish(D,me){ var w=D.win[0];
