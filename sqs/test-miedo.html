@@ -694,6 +694,8 @@ html{scroll-snap-type:y proximity}
 /* menú de seis opciones en pantallas medianas */
 .mm .nav .menu a{white-space:nowrap}
 @media (min-width:861px) and (max-width:990px){.mm .nav .menu{gap:14px;font-size:13px}.mm .nav .menu .mtest{padding:7px 13px}}
+/* sin palabras viudas */
+.mm p,.mm li,.mm blockquote{text-wrap:pretty}
 </style>
 <div class="mm">
 <script>(function(){var d=new Date(Date.now()-5*36e5).toISOString().slice(0,10);if(d>='2026-12-16'||/[?&]wl=1/.test(location.search))document.currentScript.parentNode.classList.add('wl');})();</script>
@@ -1135,4 +1137,17 @@ html{scroll-snap-type:y proximity}
   }
   requestAnimationFrame(frame);
 })();
+</script>
+<script>/* sin palabras viudas: une las tres últimas palabras de cada párrafo */
+(function(){var r=document.querySelector('.mm');if(!r)return;
+[].forEach.call(r.querySelectorAll('p,li,blockquote'),function(e){
+  if(e.querySelector('p,li,div,button,input')||e.textContent.trim().split(/\s+/).length<8)return;
+  var w=document.createTreeWalker(e,4),t=[],n;while(n=w.nextNode())t.push(n);
+  var k=2,s=false;
+  for(var i=t.length-1;i>=0&&k;i--){var v=t[i].nodeValue,o='';
+    for(var j=v.length-1;j>=0;j--){var c=v[j];
+      if(/[ \n\t]/.test(c)){if(s&&k){while(j>0&&/[ \n\t]/.test(v[j-1]))j--;c='\u00a0';k--}}else s=true;
+      o=c+o}
+    if(o!==v)t[i].nodeValue=o}
+})})();
 </script>
